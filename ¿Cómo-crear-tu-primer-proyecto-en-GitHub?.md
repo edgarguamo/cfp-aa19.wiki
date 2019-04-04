@@ -18,7 +18,8 @@ En esta pagina se debe descargar los elementos necesarios de Git dependiendo del
 
 Una vez realizado los requisitos previos, se debe ingresar a la cuenta de GitHub. La interfaz de entrada que se encontrará es:
 
-Se debe seleccionar la opción de > start a project>  para crear un  repositorio. En la siguiente ventana se debe dar un nombre y descripción al repositorio. Un vez realizado. Se debe obtener 
+Se debe seleccionar la opción de "start a project"  para crear un  repositorio. En la siguiente ventana se debe dar un nombre y descripción al repositorio. Una vez realizado será enviado al repositorio creado el cual consta solo de un archivo .md. A partir de ese archivo y de las futuras modificaciones que se realicen podrá dar forma al proyecto.
 
+Cuando es necesario realizar modificaciones  
 
   
