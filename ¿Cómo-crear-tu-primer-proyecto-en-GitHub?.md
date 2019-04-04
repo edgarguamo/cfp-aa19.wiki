@@ -20,6 +20,6 @@ Una vez realizado los requisitos previos, se debe ingresar a la cuenta de GitHub
 
 Se debe seleccionar la opción de "start a project"  para crear un  repositorio. En la siguiente ventana se debe dar un nombre y descripción al repositorio. Una vez realizado será enviado al repositorio creado el cual consta solo de un archivo .md. A partir de ese archivo y de las futuras modificaciones que se realicen podrá dar forma al proyecto.
 
-Cuando es necesario realizar modificaciones  
+Cuando es necesario modificar los archivos que tiene el proyecto de manera local se deben descargar en el computador, para eso se debe buscar una carpeta contenedora dar click derecho dentro de la misma y seleccionar la opción "Git Bush Here". Esta opción abrira  
 
   
